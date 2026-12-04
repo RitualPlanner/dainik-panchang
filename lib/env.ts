@@ -6,12 +6,7 @@ const envSchema = z.object({
     .default("development"),
   PORT: z.coerce.number().default(3000),
   NEXT_PUBLIC_APP_URL: z.string().url().default("http://localhost:3000"),
-  NEXT_PUBLIC_LOGO_URL: z
-    .string()
-    .url()
-    .default(
-      "https://res.cloudinary.com/db6qh4jsv/image/upload/v1788498372/dainik_panchang_vhzo24.png"
-    ),
+  NEXT_PUBLIC_LOGO_URL: z.string().default("/icons/logo.png"),
   NEXT_PUBLIC_API_URL: z
     .string()
     .url()

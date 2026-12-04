@@ -28,3 +28,7 @@ next-env.d.ts
 
 # cache
 .cache/
+
+# pwa (generated at build time)
+public/sw.js
+public/sw.js.map
