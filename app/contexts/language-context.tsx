@@ -114,9 +114,9 @@ export const translations: Translations = {
     en: "Loading...",
   },
   copyright: {
-    gu: "© {year} Dainik Panchang. All rights reserved.",
-    hi: "© {year} Dainik Panchang. All rights reserved.",
-    en: "© {year} Dainik Panchang. All rights reserved.",
+    gu: "© {year} RitOps. All rights reserved.",
+    hi: "© {year} RitOps. All rights reserved.",
+    en: "© {year} RitOps. All rights reserved.",
   },
 
   // Tabs
